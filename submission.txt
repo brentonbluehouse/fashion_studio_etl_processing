@@ -1,0 +1,35 @@
+CARA MENJALANKAN
+================================================================================
+
+1. Install Dependencies
+   pip install -r requirements.txt
+
+2. Setup PostgreSQL Database
+   python setup_db.py
+   - Creates database and tables
+   - Requires PostgreSQL running on localhost:5432
+
+4. Jalankan ETL Pipeline
+   python main.py
+   
+   Output: 
+   - products.csv 
+   - PostgreSQL table 
+   - Google Sheets 
+
+5. Jalankan Tests
+   pytest tests -v
+
+6. Jalankan Coverage Tests 
+   coverage run -m pytest tests
+
+7. Setelah jalankan coverage test bisa lihat coverage report di: 
+   coverage report
+
+6. Check Results
+   - CSV: products.csv file
+   - PostgreSQL: Use DBeaver or psql command
+   - Google Sheets: Open spreadsheet by ID
+
+7. URL Google Sheet: https://docs.google.com/spreadsheets/d/1FJm35pZXkW_xVuVzGQLoXFQz8GfBTomS-c9RUY6JB3Q/edit?hl=id&gid=1382047887#gid=1382047887
+8. Service Account : client_secret.json
