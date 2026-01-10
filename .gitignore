@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+.pytest_cache/
+.coverage
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Python test results
+htmlcov/
+coverage.xml
+
+# Database setup artifacts
+*.db
+
+# CSV and other data files
+*.csv
+
+# Secrets and credentials
+client_secret.json
+
+# Submission or metadata
+submission.txt
