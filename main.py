@@ -75,7 +75,7 @@ def main():
         
         db_url = os.getenv(
             'DATABASE_URL',
-            'postgresql+psycopg2://postgres:180800@localhost:5432/productsdb'
+            'postgresql+psycopg2://postgres:postgres@localhost:5432/productsdb'
         )
         
         db_save_success = save_to_postgresql(df_clean, db_url, 'products')
